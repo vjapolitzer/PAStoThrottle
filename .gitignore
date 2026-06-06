@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# ── EE (KiCad) ──────────────────────────────────────────────────────────────
+
+# KiCad auto-backups (superseded by git history)
+PCB/**/*-backups/
+
+# KiCad generated/cache files
+PCB/**/fp-info-cache
+PCB/**/*.kicad_prl
+
+# Exported files generated from KiCad source
+# Note: PCB(ABX00142).step is intentionally tracked — it's the Nano R4 3D model
+PCB/**/PAStoThrottle.step
+PCB/**/*.kicad_pcb.zip
+
+# Production fabrication backup archives (gerbers/BOM/positions are tracked)
+PCB/**/production/backups/
+
+# ── FW (PlatformIO) ──────────────────────────────────────────────────────────
+# (FW/PAStoThrottle/.gitignore handles most PlatformIO ignores)
+
+# Backup/scratch files
+FW/**/*.bak
